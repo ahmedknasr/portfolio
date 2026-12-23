@@ -2,14 +2,14 @@
 
 # 🚀 Ahmed Khaled Nasr's Portfolio
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=github)](https://ahmedknasr-dev.github.io/portfolio/)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=github)](https://ahmedknasr.github.io/portfolio/)
 [![Angular](https://img.shields.io/badge/Angular-20.3-DD0031?style=for-the-badge&logo=angular)](https://angular.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
 **A modern, responsive portfolio website built with cutting-edge Angular features**
 
-[Live Demo](https://ahmedknasr-dev.github.io/portfolio/) · [Report Bug](https://github.com/ahmedknasr-dev/portfolio/issues) · [Request Feature](https://github.com/ahmedknasr-dev/portfolio/issues)
+[Live Demo](https://ahmedknasr.github.io/portfolio/) · [Report Bug](https://github.com/ahmedknasr/portfolio/issues) · [Request Feature](https://github.com/ahmedknasr/portfolio/issues)
 
 </div>
 
@@ -193,7 +193,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Ahmed Khaled Nasr**
 
-- GitHub: [@ahmedknasr-dev](https://github.com/ahmedknasr-dev)
+- GitHub: [@ahmedknasr](https://github.com/ahmedknasr)
 - LinkedIn: [Ahmed Khaled Nasr](https://www.linkedin.com/in/ahmedknasr/)
 - Email: a.k.nasr18@gmail.com
 

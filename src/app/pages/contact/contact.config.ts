@@ -66,7 +66,7 @@ export const CONTACT_CONFIG: ContactConfig = {
   ],
   socialLinks: [
     {
-      href: 'https://github.com/ahmedknasr-dev',
+      href: 'https://github.com/ahmedknasr',
       title: 'GitHub',
       icon: 'bi-github',
       target: '_blank',
@@ -87,14 +87,14 @@ export const CONTACT_CONFIG: ContactConfig = {
       rel: 'noopener noreferrer',
     },
     {
-      href: 'https://www.facebook.com/ahmedknasr.dev',
+      href: 'https://www.facebook.com/iahmedknasr',
       title: 'Facebook',
       icon: 'bi-facebook',
       target: '_blank',
       rel: 'noopener noreferrer',
     },
     {
-      href: 'https://www.instagram.com/ahmedknasr.dev/',
+      href: 'https://www.instagram.com/ahmedknasr/',
       title: 'Instagram',
       icon: 'bi-instagram',
       target: '_blank',

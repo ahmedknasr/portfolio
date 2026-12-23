@@ -3,12 +3,12 @@ import { HeroConfig } from './hero.model';
 export const HERO_CONFIG: HeroConfig = {
   personalInfo: {
     name: 'Ahmed Khaled Nasr',
-    title: 'Code Artist, Digital Architect | @ahmedknasr.dev',
+    title: 'Code Artist, Digital Architect | @ahmedknasr',
     description:
       'Passionate full-stack software engineer with 2+ years of experience in developing scalable web applications using modern technologies like Angular, React, Node.js, NestJS, and Python FastAPI.',
     profileImage: {
       src: 'assets/images/profile.jpg',
-      alt: 'ahmedknasr.dev - Ahmed Khaled Nasr - Software Engineer',
+      alt: 'ahmedknasr - Ahmed Khaled Nasr - Software Engineer',
       width: 400,
       height: 400,
     },

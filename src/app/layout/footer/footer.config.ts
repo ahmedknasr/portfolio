@@ -2,13 +2,13 @@ import type { FooterConfig } from './footer.model';
 
 export const FOOTER_CONFIG: FooterConfig = {
   personalInfo: {
-    name: 'Ahmed Khaled Nasr (@ahmedknasr.dev)',
+    name: 'Ahmed Khaled Nasr (@ahmedknasr)',
     description:
       'Full Stack Developer passionate about creating innovative web solutions and delivering exceptional user experiences.',
   },
   socialLinks: [
     {
-      href: 'https://github.com/ahmedknasr-dev',
+      href: 'https://github.com/ahmedknasr',
       title: 'GitHub',
       icon: 'bi-github',
       target: '_blank',
@@ -29,14 +29,14 @@ export const FOOTER_CONFIG: FooterConfig = {
       rel: 'noopener noreferrer',
     },
     {
-      href: 'https://www.facebook.com/ahmedknasr.dev',
+      href: 'https://www.facebook.com/iahmedknasr',
       title: 'Facebook',
       icon: 'bi-facebook',
       target: '_blank',
       rel: 'noopener noreferrer',
     },
     {
-      href: 'https://www.instagram.com/ahmedknasr.dev/',
+      href: 'https://www.instagram.com/ahmedknasr/',
       title: 'Instagram',
       icon: 'bi-instagram',
       target: '_blank',
@@ -101,6 +101,6 @@ export const FOOTER_CONFIG: FooterConfig = {
     },
   ],
   copyright: {
-    text: 'ahmedknasr.dev | Ahmed Khaled Nasr. All rights reserved.',
+    text: 'ahmedknasr | Ahmed Khaled Nasr. All rights reserved.',
   },
 };
