@@ -41,10 +41,13 @@
             ],
             "styles": [
               "node_modules/bootstrap-icons/font/bootstrap-icons.css",
-              "node_modules/devicon/devicon.min.css",
+              {
+                "input": "node_modules/devicon/devicon.min.css",
+                "bundleName": "devicon",
+                "inject": false
+              },
               "src/styles.scss"
             ],
-            "scripts": ["node_modules/bootstrap/dist/js/bootstrap.min.js"],
             "server": "src/main.server.ts",
             "prerender": true,
             "ssr": false
