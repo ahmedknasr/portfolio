@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { ReactiveFormsModule } from '@angular/forms';
-import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClient, withXhr } from '@angular/common/http';
 import { provideZonelessChangeDetection } from '@angular/core';
 import { ContactFormComponent } from './contact-form';
 import type { ContactFormField } from '../../contact.model';
@@ -48,7 +48,10 @@ describe('ContactFormComponent', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [ContactFormComponent, ReactiveFormsModule],
-      providers: [provideZonelessChangeDetection(), provideHttpClient()],
+      providers: [
+        provideZonelessChangeDetection(),
+        provideHttpClient(withXhr()),
+      ],
     }).compileComponents();
 
     fixture = TestBed.createComponent(ContactFormComponent);

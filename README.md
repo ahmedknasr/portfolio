@@ -37,7 +37,7 @@
 | **Language**     | ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript)                                                          |
 | **Styling**      | ![SCSS](https://img.shields.io/badge/SCSS-CC6699?logo=sass) ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?logo=bootstrap) |
 | **Code Quality** | ![ESLint](https://img.shields.io/badge/ESLint-8A2BE2?logo=eslint) ![Prettier](https://img.shields.io/badge/Prettier-F7B93E?logo=prettier)  |
-| **Testing**      | ![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?logo=jasmine) ![Karma](https://img.shields.io/badge/Karma-429e38?logo=karma)        |
+| **Testing**      | ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest)                                                                          |
 | **Git Hooks**    | ![Husky](https://img.shields.io/badge/Husky-042B37?logo=git) ![lint--staged](https://img.shields.io/badge/lint--staged-black?logo=git)     |
 | **CI/CD**        | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions)                                                  |
 | **Hosting**      | ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=github)                                                              |
@@ -150,7 +150,7 @@ This project maintains high code quality standards through:
 
 ### 🧪 Testing
 
-- **Unit Tests** - Comprehensive test coverage with Jasmine & Karma
+- **Unit Tests** - Comprehensive test coverage with Vitest
 - **CI Testing** - Automated testing in the pipeline
 
 ### 📝 Commit Standards
