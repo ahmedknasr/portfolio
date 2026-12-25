@@ -54,11 +54,6 @@ export const SKILLS_CONFIG: SkillsConfig = {
           icon: 'devicon-storybook-plain',
           category: 'Frontend',
         },
-        {
-          name: 'Ionic',
-          icon: 'devicon-ionic-original',
-          category: 'Frontend',
-        },
       ],
     },
     {
