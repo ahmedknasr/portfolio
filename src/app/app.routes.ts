@@ -14,7 +14,7 @@ export const routes: Routes = [
     title: 'Technical Skills',
     data: {
       description:
-        'Technologies and tools Ahmed Khaled Nasr uses to build modern web applications, including Angular, TypeScript, JavaScript and Node.js.',
+        'Technologies Ahmed Khaled Nasr works with, including Angular, TypeScript, Python, FastAPI and PostgreSQL.',
     },
     loadComponent: () =>
       import('./pages/skills/skills').then((m: ComponentModule) => m['Skills']),
@@ -24,7 +24,7 @@ export const routes: Routes = [
     title: 'Projects',
     data: {
       description:
-        'Projects by Ahmed Khaled Nasr, a Full Stack Developer building scalable, performant web applications with Angular and TypeScript.',
+        'Public projects by Ahmed Khaled Nasr, a full-stack software engineer working with Angular, TypeScript and Python.',
     },
     loadComponent: () =>
       import('./pages/projects/projects').then(
@@ -36,7 +36,7 @@ export const routes: Routes = [
     title: 'Professional Experience',
     data: {
       description:
-        'Professional experience of Ahmed Khaled Nasr, Full Stack Developer at Progressio Solutions, building software with Angular and TypeScript.',
+        'Professional experience of Ahmed Khaled Nasr, Software Engineer at Progressio Solutions, working with Angular, Python and FastAPI.',
     },
     loadComponent: () =>
       import('./pages/experience/experience').then(
@@ -48,7 +48,7 @@ export const routes: Routes = [
     title: 'Contact',
     data: {
       description:
-        'Get in touch with Ahmed Khaled Nasr about projects, collaborations or new opportunities in full stack and Angular development.',
+        'Get in touch with Ahmed Khaled Nasr about projects, collaborations or new opportunities in full-stack software engineering.',
     },
     loadComponent: () =>
       import('./pages/contact/contact').then(

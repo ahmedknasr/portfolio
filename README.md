@@ -74,7 +74,7 @@ portfolio/
 
 ### Prerequisites
 
-- Node.js (v20 or higher)
+- Node.js (v24.15 or higher)
 - npm (v10 or higher)
 
 ### Installation
@@ -82,7 +82,7 @@ portfolio/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/ahmed-khaled18/portfolio.git
+   git clone https://github.com/ahmedknasr/portfolio.git
    cd portfolio
    ```
 

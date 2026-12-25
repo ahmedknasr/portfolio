@@ -7,11 +7,11 @@ import {
 } from '@angular/router';
 
 export const SITE_URL: string = 'https://ahmedknasr.github.io/portfolio/';
-export const SITE_NAME: string = 'Ahmed Khaled Nasr - Full Stack Developer';
+export const SITE_NAME: string = 'Ahmed Khaled Nasr - Software Engineer';
 export const DEFAULT_TITLE: string =
-  'Ahmed Khaled Nasr (@ahmedknasr) - Full Stack Developer | Angular & TypeScript Expert';
+  'Ahmed Khaled Nasr - Software Engineer | Angular, Python, FastAPI';
 export const DEFAULT_DESCRIPTION: string =
-  'ahmedknasr - Experienced Full Stack Developer specializing in Angular, TypeScript, and modern web technologies. Building scalable, performant web applications with clean code and best practices.';
+  'Software engineer building full-stack web products with Angular, TypeScript, Python and FastAPI. Based in New Cairo, Egypt.';
 
 /**
  * Sets the page title, description, canonical URL and Open Graph / Twitter

@@ -1,142 +1,55 @@
-<section class="coming-soon-section min-vh-100" aria-labelledby="projects-heading">
-  <div class="container h-100 d-flex align-items-center">
-    <div class="row justify-content-center w-100">
-      <div class="col-12 col-lg-10 col-xl-8 text-center py-4">
-        <!-- Animated Icon -->
-        <div class="icon-wrapper mb-3" aria-hidden="true">
-          <div class="icon-container">
-            <i class="bi bi-code-slash display-3 text-primary"></i>
-            <div class="icon-circle circle-1"></div>
-            <div class="icon-circle circle-2"></div>
-            <div class="icon-circle circle-3"></div>
-          </div>
-        </div>
-
-        <!-- Main Heading -->
-        <h1 id="projects-heading" class="display-3 fw-bold mb-3 animate-text">
-          <span class="text-primary">Amazing</span>
-          Projects
-        </h1>
-        <h2 class="display-6 fw-bold text-dark mb-3 animate-text-delay-1">Coming Soon</h2>
-
-        <!-- Description -->
-        <p class="lead text-muted mb-4 animate-text-delay-2">
-          I'm currently working on showcasing my best projects here.
-          <br />
-          Stay tuned for exciting web applications, tools, and creative solutions!
-        </p>
-
-        <!-- Features Preview -->
-        <div class="row g-3 mb-4 animate-text-delay-3">
-          <div class="col-md-4">
-            <div class="feature-card card border-0 shadow-sm h-100 p-3">
-              <div class="feature-icon text-primary mb-2">
-                <i class="bi bi-rocket-takeoff fs-2"></i>
-              </div>
-              <h6 class="fw-bold mb-2">Full-Stack Apps</h6>
-              <p class="text-muted small mb-0">Complete web applications built with modern technologies</p>
-            </div>
-          </div>
-
-          <div class="col-md-4">
-            <div class="feature-card card border-0 shadow-sm h-100 p-3">
-              <div class="feature-icon text-primary mb-2">
-                <i class="bi bi-palette fs-2"></i>
-              </div>
-              <h6 class="fw-bold mb-2">UI/UX Design</h6>
-              <p class="text-muted small mb-0">Beautiful and responsive user interfaces</p>
-            </div>
-          </div>
-
-          <div class="col-md-4">
-            <div class="feature-card card border-0 shadow-sm h-100 p-3">
-              <div class="feature-icon text-primary mb-2">
-                <i class="bi bi-lightning-charge fs-2"></i>
-              </div>
-              <h6 class="fw-bold mb-2">Performance</h6>
-              <p class="text-muted small mb-0">Optimized and scalable solutions</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Call to Action -->
-        <div class="cta-section animate-text-delay-4">
-          <p class="text-muted mb-3 small">
-            <i class="bi bi-clock me-2"></i>
-            Meanwhile, check out my skills and experience
-          </p>
-          <div class="d-flex gap-2 justify-content-center flex-wrap">
-            <a href="#/skills" class="btn btn-primary px-4 py-2 rounded-3 shadow-sm">
-              <i class="bi bi-star me-2"></i>
-              View My Skills
-            </a>
-            <a href="#/experience" class="btn btn-outline-primary px-4 py-2 rounded-3">
-              <i class="bi bi-briefcase me-2"></i>
-              My Experience
-            </a>
-          </div>
-        </div>
-
-        <!-- Social Links (Optional) -->
-        <div class="social-links mt-4 animate-text-delay-5">
-          <p class="text-muted mb-2 small">Follow my work</p>
-          <div class="d-flex gap-3 justify-content-center">
-            <a
-              href="https://github.com/ahmedknasr"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="social-icon"
-              aria-label="GitHub"
-            >
-              <i class="bi bi-github fs-5"></i>
-            </a>
-            <a
-              href="https://www.linkedin.com/in/ahmedknasr/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="social-icon"
-              aria-label="LinkedIn"
-            >
-              <i class="bi bi-linkedin fs-5"></i>
-            </a>
-            <a
-              href="https://www.facebook.com/iahmedknasr"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="social-icon"
-              aria-label="Facebook"
-            >
-              <i class="bi bi-facebook fs-5"></i>
-            </a>
-            <a
-              href="https://www.instagram.com/ahmedknasr/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="social-icon"
-              aria-label="Instagram"
-            >
-              <i class="bi bi-instagram fs-5"></i>
-            </a>
-            <a
-              href="https://wa.me/201101100483"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="social-icon"
-              aria-label="WhatsApp"
-            >
-              <i class="bi bi-whatsapp fs-5"></i>
-            </a>
-          </div>
-        </div>
+<section class="py-5 bg-light min-vh-100" aria-labelledby="projects-heading">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-12 text-center">
+        <h1 id="projects-heading" class="display-4 fw-bold mb-3 text-dark">{{ config.pageTitle }}</h1>
+        <p class="lead text-muted">{{ config.pageDescription }}</p>
       </div>
     </div>
-  </div>
 
-  <!-- Animated Background Elements -->
-  <div class="bg-shapes">
-    <div class="shape shape-1"></div>
-    <div class="shape shape-2"></div>
-    <div class="shape shape-3"></div>
-    <div class="shape shape-4"></div>
+    <div class="row g-4">
+      @for (project of config.projects; track project.repositoryUrl) {
+        <div class="col-md-6 col-lg-4">
+          <article class="project-card card border-0 shadow-sm bg-white rounded-3 p-4 h-100">
+            <h2 class="h4 fw-bold text-dark mb-3">{{ project.name }}</h2>
+            <p class="text-muted mb-4">{{ project.description }}</p>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              @for (technology of project.technologies; track technology) {
+                <span class="badge bg-light text-dark border border-secondary border-opacity-25 px-3 py-2 fw-medium">
+                  {{ technology }}
+                </span>
+              }
+            </div>
+            <div class="d-flex flex-wrap gap-2 mt-auto">
+              <a
+                [href]="project.repositoryUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                [attr.aria-label]="'View ' + project.name + ' code on GitHub'"
+              >
+                <i class="bi bi-github me-2" aria-hidden="true"></i>
+                View code
+              </a>
+              @if (project.liveUrl) {
+                <a
+                  [href]="project.liveUrl"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-primary"
+                  [attr.aria-label]="'Open ' + project.name + ' live site'"
+                >
+                  Live site
+                </a>
+              }
+            </div>
+          </article>
+        </div>
+      }
+    </div>
+
+    <p class="text-center text-muted mt-5 mb-0">
+      <a routerLink="/experience">See my professional experience</a>
+    </p>
   </div>
 </section>

@@ -42,30 +42,6 @@
                       <h6 class="skill-name mb-2 fw-semibold text-dark small lh-sm">
                         {{ skill.name }}
                       </h6>
-                      @if (skill.stars !== undefined) {
-                        <div class="star-rating mt-auto mb-2">
-                          @for (star of [1, 2, 3, 4, 5]; track star) {
-                            @if (skill.stars >= star) {
-                              <i class="bi bi-star-fill text-warning"></i>
-                            } @else if (skill.stars >= star - 0.5) {
-                              <i class="bi bi-star-half text-warning"></i>
-                            } @else {
-                              <i class="bi bi-star text-warning"></i>
-                            }
-                          }
-                        </div>
-                      }
-                      @if (skill.level) {
-                        <span
-                          class="badge mt-1"
-                          [class.bg-success]="skill.level === 'Expert'"
-                          [class.bg-primary]="skill.level === 'Advanced'"
-                          [class.bg-info]="skill.level === 'Intermediate'"
-                          [class.bg-secondary]="skill.level === 'Beginner'"
-                        >
-                          {{ skill.level }}
-                        </span>
-                      }
                     </div>
                   </div>
                 </div>

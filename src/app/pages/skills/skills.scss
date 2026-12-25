@@ -30,29 +30,6 @@
       max-height: 48px;
     }
   }
-
-  .star-rating {
-    display: flex;
-    justify-content: center;
-    gap: 2px;
-    font-size: 0.875rem;
-
-    i {
-      transition: transform 0.2s ease;
-    }
-  }
-
-  .skill-card:hover .star-rating i {
-    transform: scale(1.2);
-  }
-
-  .badge {
-    font-size: 0.7rem;
-    font-weight: 600;
-    padding: 0.25rem 0.5rem;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-  }
 }
 
 // Responsive adjustments

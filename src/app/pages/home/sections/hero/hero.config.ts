@@ -3,9 +3,9 @@ import { HeroConfig } from './hero.model';
 export const HERO_CONFIG: HeroConfig = {
   personalInfo: {
     name: 'Ahmed Khaled Nasr',
-    title: 'Code Artist, Digital Architect | @ahmedknasr',
+    title: 'Software Engineer | Full-Stack (Angular, Python/FastAPI)',
     description:
-      'Passionate full-stack software engineer with 2+ years of experience in developing scalable web applications using modern technologies like Angular, React, Node.js, NestJS, and Python FastAPI.',
+      'I build web products across the stack and the shared libraries that make them faster to build. 3+ years of experience with Angular, TypeScript, Python and FastAPI.',
     profileImage: {
       src: 'assets/images/profile.jpg',
       alt: 'ahmedknasr - Ahmed Khaled Nasr - Software Engineer',
@@ -15,17 +15,16 @@ export const HERO_CONFIG: HeroConfig = {
   },
   skills: [
     { name: 'Angular' },
-    { name: 'React' },
-    { name: 'NestJS' },
-    { name: 'FastAPI' },
     { name: 'TypeScript' },
     { name: 'Python' },
+    { name: 'FastAPI' },
+    { name: 'PostgreSQL' },
   ],
   actions: [
     {
       label: 'Download Resume',
       href: 'assets/files/ahmed-khaled.pdf',
-      download: 'Ahmed-Khaled-Resume.pdf',
+      download: 'Ahmed_Khaled_Nasr_Software_Engineer.pdf',
     },
     {
       label: 'Get In Touch',

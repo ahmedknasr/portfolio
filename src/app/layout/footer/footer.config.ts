@@ -4,7 +4,7 @@ export const FOOTER_CONFIG: FooterConfig = {
   personalInfo: {
     name: 'Ahmed Khaled Nasr (@ahmedknasr)',
     description:
-      'Full Stack Developer passionate about creating innovative web solutions and delivering exceptional user experiences.',
+      'Software engineer building full-stack web products with Angular and Python.',
   },
   socialLinks: [
     {
