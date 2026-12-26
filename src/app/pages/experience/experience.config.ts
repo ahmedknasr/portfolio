@@ -15,12 +15,12 @@ export const EXPERIENCE_CONFIG: ExperienceConfig = {
       description:
         'Building full-stack web products and the internal libraries they run on, from data access and permissions to payment flows and Arabic/English interfaces.',
       achievements: [
-        'Set up the internal Python library and led development of its core: dependency injection, error handling, CRUD route generation and a generic async repository',
-        'Co-developed, as top contributor, an Angular toolkit of 40+ UI components reused across five applications',
-        'Wrote most of the toolkit’s typed data layer, with signal-based state, optimistic updates, page caching and 350+ unit tests',
+        'Set up the internal Python library and developed core parts of it: dependency injection, error handling, CRUD route generation and a generic async repository',
+        'Co-developed an Angular toolkit of 40+ UI components reused across five applications',
+        'Developed the toolkit’s typed data layer, with signal-based state, optimistic updates, page caching and 350+ unit tests',
         'Implemented the toolkit’s OpenID Connect sign-in service (Authorization Code flow with PKCE)',
-        'Developed much of an Arabic/English ordering app for a distribution company, including most of its wallet and payment flow',
-        'Planned and assigned work, reviewed pull requests and shared architecture decisions for both libraries',
+        'Developed features for a distribution company’s Arabic/English ordering app, including cart, checkout, wallet and payments',
+        'Help plan work, review pull requests and take part in architecture decisions for both libraries',
       ],
       technologies: [
         'Angular',
